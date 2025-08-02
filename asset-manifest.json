@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/context-API-Example/static/css/main.e6c13ad2.css",
+    "main.js": "/context-API-Example/static/js/main.844a7e19.js",
+    "static/js/453.2c4d6784.chunk.js": "/context-API-Example/static/js/453.2c4d6784.chunk.js",
+    "index.html": "/context-API-Example/index.html",
+    "main.e6c13ad2.css.map": "/context-API-Example/static/css/main.e6c13ad2.css.map",
+    "main.844a7e19.js.map": "/context-API-Example/static/js/main.844a7e19.js.map",
+    "453.2c4d6784.chunk.js.map": "/context-API-Example/static/js/453.2c4d6784.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.844a7e19.js"
+  ]
+}
